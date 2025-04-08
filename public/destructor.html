@@ -6,14 +6,16 @@
     <script src="componentes.js"></script>
   </head>
   <body>
-    <a-scene>
+    <a-scene obb-colliders="showColliders: true">
 
-      <a-entity id="roja" position="0 0.5 -3" trazador    
+
+      <a-entity id="roja" position="0 0.5 -3"   
       geometry="primitive: box" material="color: red"
+      obb-collider
       >
       </a-entity>
 
-      <a-entity id="azul" position="3 0.5 -3" trazador
+      <a-entity id="azul" position="3 0.5 -3" 
       geometry="primitive: box" material="color: blue"
       raycaster="showLine: true; lineColor: red"
       animation="property: rotation; to: 0 360 0; dur: 6000; loop:true;
