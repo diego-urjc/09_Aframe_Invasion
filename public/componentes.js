@@ -10,3 +10,20 @@ AFRAME.registerComponent('destructor', {
         });
     }
 });
+AFRAME.registerComponent('defensor', {
+    init: function () {
+        const id = this.el.getAttribute('id');
+
+        this.el.setAttribute('geometry', 'primitive: sphere; radius: 0.1');
+       
+        this.el.setAttribute('raycaster', {
+            objects: '[obb-collider]',
+            far: 5,
+            showLine: true,
+            lineColor: 'red'
+        });
+        this.el.setAttribute('obb-collider', '');
+        this.el.setAttribute('destructor', '');
+    }
+});
+
