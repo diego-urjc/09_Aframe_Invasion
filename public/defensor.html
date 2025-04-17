@@ -10,36 +10,30 @@
 
 
       <a-entity id="roja" position="0 0.5 -3"     
-        geometry="primitive: box" material="color: red"
+        geometry="primitive: box" material="color: green"
         obb-collider>
       </a-entity>
 
       <a-entity id="roja" position="-2 0 -3"     
-        geometry="primitive: box" material="color: red"
+        geometry="primitive: box" material="color: green"
         obb-collider>
       </a-entity>
 
       <a-entity id="roja" position="2 0 -3"     
-        geometry="primitive: box" material="color: red"
+        geometry="primitive: box" material="color: green"
         obb-collider>
       </a-entity>
 
       
-      <a-entity id="soporte" >
-        <a-entity camera position="0 1.6 1" look-controls wasd-controls
-        material="color: blue"
-        defensor>
+      <a-entity wasd-controls movement-controls="fly: true" look-controls>
 
-            <a-entity id="puntero" position="0 0 -2"
-              geometry="primitive: ring; radiusInner: 0.01; radiusOuter: 0.02"
-              material="color: red">
-            </a-entity>
+        <a-entity camera="active: true" position="0 1.6 0">
+          <a-entity 
+            position="0 -0.5 -1" defensor>
+          </a-entity>
         </a-entity>
+
       </a-entity>
-
-
-      
-
     </a-scene>
   </body>
 </html>
