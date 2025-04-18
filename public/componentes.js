@@ -27,3 +27,27 @@ AFRAME.registerComponent('defensor', {
     }
 });
 
+AFRAME.registerComponent('invasor', {
+    init: function () {
+      const el = this.el;
+  
+      el.setAttribute('geometry', 'primitive: box');
+      el.setAttribute('material', 'color: blue');
+      el.setAttribute('obb-collider', 'minimumColliderDimension: 0.1');
+
+  
+      el.addEventListener('obbcollisionstarted', (event) => {
+  
+        const target = event.detail.withEl;
+  
+        if (target.hasAttribute('camera')) {
+          target.parentNode.removeChild(target);
+          console.log("¡Cámara eliminada!");
+        }
+      });
+    }
+  });
+
+
+  
+  

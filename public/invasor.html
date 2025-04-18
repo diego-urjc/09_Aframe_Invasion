@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="componentes.js"></script>
+  </head>
+  <body>
+    <a-scene obb-colliders="showColliders: true">
+
+
+      <a-entity id="invasor1" position="0 0 -3"     
+        geometry="primitive: box" 
+        obb-collider invasor animation ="property: position ; to: 0 1.6 0; dur: 6000; easing: linear" >
+      </a-entity>
+
+      <a-entity id="invasor2" position="-2 2 -3"     
+        geometry="primitive: box"  animation ="property: position ; to: 0 1.6 0; dur: 6000; easing: linear"
+        obb-collider invasor>
+      </a-entity>
+
+      <a-entity id="invasor3" position="2 1.6 -3"     
+        geometry="primitive: box" 
+        obb-collider invasor animation ="property: position ; to: 0 1.6 0; dur: 6000; easing: linear">
+      </a-entity>
+
+      
+      <a-entity wasd-controls movement-controls="fly: true" look-controls>
+
+        <a-entity id ="jugador" camera="active: true" obb-collider position="0 1.6 0">
+          <a-entity 
+            position="0 -0.5 -1" defensor>
+          </a-entity>
+        </a-entity>
+
+      </a-entity>
+    </a-scene>
+  </body>
+</html>
