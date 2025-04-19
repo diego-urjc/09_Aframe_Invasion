@@ -48,6 +48,48 @@ AFRAME.registerComponent('invasor', {
     }
   });
 
+  AFRAME.registerComponent('invasores', {
+    init: function () {
+      const sceneEl = this.el.sceneEl;
 
+      const texto = document.createElement('a-entity');
+          texto.setAttribute('text', {
+            value: 'INVASION, THE GAME',
+            align: 'center',
+            width: 6,
+            color: 'red'
+          });
+
+          texto.setAttribute('position', '0 3 -4');
+
+          sceneEl.appendChild(texto);
+  
+      setInterval(() => {
+        
+        const nuevoInvasor = document.createElement('a-entity');
+  
+        // Posición y rotación aleatoria
+        const x = Math.random() * 20 - 10;
+        const y = Math.random() * 5 + 1;
+        const z = Math.random() * 20 - 10;
+        const rx = Math.random() * 360;
+        const ry = Math.random() * 360;
+        const rz = Math.random() * 360;
+  
+        nuevoInvasor.setAttribute('position', `${x} ${y} ${z}`);
+        nuevoInvasor.setAttribute('rotation', `${rx} ${ry} ${rz}`);
+        nuevoInvasor.setAttribute('invasor', ''); // tu componente invasor
+        nuevoInvasor.setAttribute('animation', {
+          property: 'position',
+          to: '0 1.6 0', 
+          dur: 3000,
+          easing: 'linear'
+        });
+  
+        sceneEl.appendChild(nuevoInvasor);
+      }, 5000);
+    }
+  });
+  
   
   
