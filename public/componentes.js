@@ -54,7 +54,7 @@ AFRAME.registerComponent('invasor', {
 
       const texto = document.createElement('a-entity');
           texto.setAttribute('text', {
-            value: 'INVASION, THE GAME',
+            value: 'INVASION, THE GAME (mira alrededor, los invasores pueden llegar desde cualquier direccion)' ,
             align: 'center',
             width: 6,
             color: 'red'
