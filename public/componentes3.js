@@ -74,7 +74,6 @@ AFRAME.registerComponent('destructor', {
   
     AFRAME.registerComponent('invasores', {
     
-
       schema: {
         timer: { type: 'number', default: 5000 },
         timer_animation: { type: 'number', default: 3000 },
@@ -106,10 +105,11 @@ AFRAME.registerComponent('destructor', {
           const rx = Math.random() * 360;
           const ry = Math.random() * 360;
           const rz = Math.random() * 360;
+
     
           nuevoInvasor.setAttribute('position', `${x} ${y} ${z}`);
           nuevoInvasor.setAttribute('rotation', `${rx} ${ry} ${rz}`);
-          nuevoInvasor.setAttribute('invasor', ''); // tu componente invasor
+          nuevoInvasor.setAttribute('invasor', ''); 
           nuevoInvasor.setAttribute('animation', {
             property: 'position',
             to: '0 1.6 0', 

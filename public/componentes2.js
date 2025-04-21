@@ -102,7 +102,7 @@ AFRAME.registerComponent('destructor', {
     
           nuevoInvasor.setAttribute('position', `${x} ${y} ${z}`);
           nuevoInvasor.setAttribute('rotation', `${rx} ${ry} ${rz}`);
-          nuevoInvasor.setAttribute('invasor', ''); // tu componente invasor
+          nuevoInvasor.setAttribute('invasor', ''); 
           nuevoInvasor.setAttribute('animation', {
             property: 'position',
             to: '0 1.6 0', 
