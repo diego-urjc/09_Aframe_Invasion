@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="componentes3.js"></script>
+  </head>
+  <body>
+    <a-scene obb-colliders="showColliders: true">
+
+      <a-assets>
+        <img src="haumea.png" id="haumea">
+      </a-assets>
+
+      <a-entity invasores=" timer: 3000; timer_animation: 5000">
+      </a-entity>
+      
+
+      <a-entity wasd-controls movement-controls="fly: true" look-controls>
+
+        <a-entity id ="jugador" camera="active: true" obb-collider position="0 1.6 0">
+          <a-entity 
+            position="0 -0.5 -1" defensor>
+          </a-entity>
+        </a-entity>
+
+        <a-sky  src="#haumea"></a-sky>
+
+      </a-entity>
+    </a-scene>
+  </body>
+</html>
